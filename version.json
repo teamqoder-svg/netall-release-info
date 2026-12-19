@@ -1,19 +1,17 @@
 {
-  "versionCode": 43,
-  "versionName": "1.0.42",
-  "apk": "NET-ANALYZER-1.0.42.apk",
-  "size": 14217326,
-  "sha256": "7382f8f00bb734604485102027d026ccc2b1baa9f8facdebf38897a92bc9635a",
+  "versionCode": 44,
+  "versionName": "1.0.43",
+  "apk": "NET-ANALYZER-1.0.43.apk",
+  "size": 14233710,
+  "sha256": "0ef3d7b68dfa8b97fb133a1b3b3ed49b9a30ed93c33e12bcfbd0a063a20505bd",
   "minSdk": 26,
   "publishedAt": "2026-12-19",
   "notes": [
-    "The latest version check now reads version.json from this GitHub repository.",
-    "Settings has a Check latest version section with a Check version action.",
-    "A newer version shows its details and enables the download button."
+    "Screen content stays above the system navigation buttons on every screen.",
+    "New app background with a gradient, soft color glows and a faint network grid."
   ],
   "notesFa": [
-    "بررسی آخرین نسخه حالا فایل version.json را از همین مخزن گیت‌هاب می‌خواند.",
-    "در تنظیمات بخش بررسی آخرین نسخه با دکمهٔ بررسی نسخه اضافه شد.",
-    "اگر نسخهٔ جدید باشد جزئیات نمایش داده می‌شود و دکمهٔ دانلود فعال می‌شود."
+    "محتوای صفحه‌ها دیگر زیر دکمه‌های ناوبری گوشی (بک، هوم و برنامه‌ها) نمی‌رود.",
+    "پس‌زمینهٔ جدید برنامه با گرادیان، نورهای رنگی ملایم و شبکهٔ کم‌رنگ."
   ]
 }
