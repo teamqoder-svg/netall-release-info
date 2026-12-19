@@ -1,17 +1,17 @@
 {
-  "versionCode": 44,
-  "versionName": "1.0.43",
-  "apk": "NET-ANALYZER-1.0.43.apk",
-  "size": 14233710,
-  "sha256": "0ef3d7b68dfa8b97fb133a1b3b3ed49b9a30ed93c33e12bcfbd0a063a20505bd",
+  "versionCode": 45,
+  "versionName": "1.0.44",
+  "apk": "NET-ANALYZER-1.0.44.apk",
+  "size": 14227190,
+  "sha256": "798ea2240afa636d678f5e2a26783fc6dc617ebc27be090f5a49a2464f7cd8ac",
   "minSdk": 26,
   "publishedAt": "2026-12-19",
   "notes": [
-    "Screen content stays above the system navigation buttons on every screen.",
-    "New app background with a gradient, soft color glows and a faint network grid."
+    "Scanner devices tab shows found devices as a grid of type icons, four per row; tap a tile to see its full data.",
+    "A MAC button sits beside each device IP and checks the MAC on demand; when no source answers it says Not available."
   ],
   "notesFa": [
-    "محتوای صفحه‌ها دیگر زیر دکمه‌های ناوبری گوشی (بک، هوم و برنامه‌ها) نمی‌رود.",
-    "پس‌زمینهٔ جدید برنامه با گرادیان، نورهای رنگی ملایم و شبکهٔ کم‌رنگ."
+    "قسمت دیوایس‌های اسکنر دستگاه‌ها را به شکل شبکه‌ای از نماد نوع دستگاه، چهار خانه در هر ردیف نشان می‌دهد؛ با زدن هر خانه داده‌های کامل آن دیده می‌شود.",
+    "کنار هر IP یک دکمهٔ MAC هست که با زدن آن مک بررسی می‌شود؛ اگر به دست نیاید «در دسترس نمی باشد» نمایش داده می‌شود."
   ]
 }
