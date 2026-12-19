@@ -1,21 +1,19 @@
 {
-  "versionCode": 42,
-  "versionName": "1.0.41",
-  "apk": "NET-ANALYZER-1.0.41.apk",
-  "size": 14217334,
-  "sha256": "c61cd34e61f0e077f0fe925977d32ceac826bbae5c0799c09486a5a6a8811a7b",
+  "versionCode": 43,
+  "versionName": "1.0.42",
+  "apk": "NET-ANALYZER-1.0.42.apk",
+  "size": 14217326,
+  "sha256": "7382f8f00bb734604485102027d026ccc2b1baa9f8facdebf38897a92bc9635a",
   "minSdk": 26,
   "publishedAt": "2026-12-19",
   "notes": [
-    "The app checks for a new version on every launch and shows its details before download.",
-    "The update dialog shows the version, release date, size, hash and a download question.",
-    "PDF and Excel reports have a branded header, logo, print date and tables.",
-    "New NetALL logo and a 0/1 rain splash screen."
+    "The latest version check now reads version.json from this GitHub repository.",
+    "Settings has a Check latest version section with a Check version action.",
+    "A newer version shows its details and enables the download button."
   ],
   "notesFa": [
-    "برنامه در هر بار ورود نسخهٔ جدید را بررسی می‌کند و پیش از دانلود جزئیاتش را نشان می‌دهد.",
-    "پنجرهٔ به‌روزرسانی نسخه، تاریخ انتشار، حجم، هش و پرسش برای دانلود را نشان می‌دهد.",
-    "گزارش‌های PDF و Excel سربرگ، لوگو، تاریخ چاپ و جدول دارند.",
-    "لوگوی جدید NetALL و صفحهٔ شروع باران ۰ و ۱."
+    "بررسی آخرین نسخه حالا فایل version.json را از همین مخزن گیت‌هاب می‌خواند.",
+    "در تنظیمات بخش بررسی آخرین نسخه با دکمهٔ بررسی نسخه اضافه شد.",
+    "اگر نسخهٔ جدید باشد جزئیات نمایش داده می‌شود و دکمهٔ دانلود فعال می‌شود."
   ]
 }
