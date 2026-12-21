@@ -1,17 +1,17 @@
 {
-  "versionCode": 46,
-  "versionName": "1.0.45",
-  "apk": "NET-ANALYZER-1.0.45.apk",
-  "size": 14227194,
-  "sha256": "f5f83e6d340efd392295831bbfe995d550b582311269a86eb71c9b47b4597c56",
+  "versionCode": 47,
+  "versionName": "1.0.46",
+  "apk": "NET-ANALYZER-1.0.46.apk",
+  "size": 14246234,
+  "sha256": "7205c1cf2a612f64c77f47b883b36c1ca777a58c5957332c944cce008f990a04",
   "minSdk": 26,
   "publishedAt": "2026-12-21",
   "notes": [
-    "SSH and Telnet terminal: commands now leave the app on the first try. The socket write runs off the main thread, and a failed send shows an error and keeps the typed line.",
-    "The screen no longer goes under the keyboard: the app pads the content by the keyboard height even when the system reports no keyboard inset, and Android 8 to 10 keeps the resizable window layout."
+    "Settings, Appearance has a new Background choice with five network themes: Network grid, Radar, Signal waves, Network map and Frequency spectrum. A preview shows the selected one.",
+    "The background is saved with your settings, is included in settings export, and follows dark and light mode."
   ],
   "notesFa": [
-    "ترمینال SSH و Telnet: دستور از همان بار اول ارسال می‌شود. نوشتن روی سوکت بیرون از رشتهٔ اصلی انجام می‌شود و اگر ارسال نشود خطا نشان داده می‌شود و متن نوشته‌شده می‌ماند.",
-    "صفحه دیگر زیر کیبورد نمی‌رود: ارتفاع کیبورد از خود پنجره اندازه‌گیری می‌شود تا حتی وقتی سیستم اندازهٔ کیبورد را صفر گزارش می‌کند محتوا بالا بماند، و در اندروید ۸ تا ۱۰ چیدمان پنجرهٔ قابل‌تغییر اندازه حفظ می‌شود."
+    "در تنظیمات، بخش ظاهر و زبان، گزینهٔ «پس‌زمینه» اضافه شد با پنج طرح شبکه‌ای: شبکه، رادار، موج سیگنال، نقشهٔ شبکه و طیف فرکانس. پیش‌نمایش طرح انتخاب‌شده را نشان می‌دهد.",
+    "پس‌زمینه با تنظیمات ذخیره می‌شود، در خروجی تنظیمات می‌آید و با تم تیره و روشن هماهنگ است."
   ]
 }
