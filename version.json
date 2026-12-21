@@ -1,19 +1,19 @@
 {
-  "versionCode": 50,
-  "versionName": "1.0.49",
-  "apk": "NET-ANALYZER-1.0.49.apk",
-  "size": 14249810,
-  "sha256": "d1a0487a5350bf04de87689dc490e5faa479c4644bc563aa281db16d0aafe4cf",
+  "versionCode": 51,
+  "versionName": "1.0.50",
+  "apk": "NET-ANALYZER-1.0.50.apk",
+  "size": 14249806,
+  "sha256": "7836ec7ef7fb157030c69756ad7bce6bc24953d8ba404c044a92848c42afa64b",
   "minSdk": 26,
   "publishedAt": "2026-12-21",
   "notes": [
     "Content, tab labels and buttons stay above the phone's navigation buttons. The app measures the bottom bar height from the window and pads with it when the system does not report it.",
     "Splash screen: the 0/1 digits no longer overlap; columns and line spacing follow the glyph size.",
-    "The in-app guide card now stays fully above the phone's navigation buttons."
+    "The in-app guide card is now centered on screen so it never sits behind the phone's navigation buttons."
   ],
   "notesFa": [
     "محتوا، نوشته‌های نوار پایین و دکمه‌ها دیگر زیر دکمه‌های ناوبری گوشی نمی‌روند. برنامه ارتفاع نوار پایین را از خود پنجره اندازه می‌گیرد و اگر سیستم آن را گزارش نکند، همان مقدار را فاصله می‌دهد.",
     "صفحهٔ اسپلش: اعداد ۰ و ۱ دیگر روی هم نمی‌افتند؛ فاصلهٔ ستون‌ها و خط‌ها با اندازهٔ رقم‌ها تنظیم می‌شود.",
-    "کارت راهنمای داخل برنامه حالا کامل بالای دکمه‌های ناوبری گوشی دیده می‌شود."
+    "کارت راهنمای داخل برنامه حالا در مرکز صفحه نمایش داده می‌شود تا هرگز زیر دکمه‌های ناوبری گوشی نرود."
   ]
 }
