@@ -1,17 +1,15 @@
 {
-  "versionCode": 47,
-  "versionName": "1.0.46",
-  "apk": "NET-ANALYZER-1.0.46.apk",
+  "versionCode": 48,
+  "versionName": "1.0.47",
+  "apk": "NET-ANALYZER-1.0.47.apk",
   "size": 14246234,
-  "sha256": "7205c1cf2a612f64c77f47b883b36c1ca777a58c5957332c944cce008f990a04",
+  "sha256": "76ac4b1b273d2c576322328f6ca02286a37ff46ad20dd8beb830fbba9769d6fe",
   "minSdk": 26,
   "publishedAt": "2026-12-21",
   "notes": [
-    "Settings, Appearance has a new Background choice with five network themes: Network grid, Radar, Signal waves, Network map and Frequency spectrum. A preview shows the selected one.",
-    "The background is saved with your settings, is included in settings export, and follows dark and light mode."
+    "Dark mode: texts without a color of their own now take the theme's light text color instead of black, so every label stays readable on the dark background."
   ],
   "notesFa": [
-    "در تنظیمات، بخش ظاهر و زبان، گزینهٔ «پس‌زمینه» اضافه شد با پنج طرح شبکه‌ای: شبکه، رادار، موج سیگنال، نقشهٔ شبکه و طیف فرکانس. پیش‌نمایش طرح انتخاب‌شده را نشان می‌دهد.",
-    "پس‌زمینه با تنظیمات ذخیره می‌شود، در خروجی تنظیمات می‌آید و با تم تیره و روشن هماهنگ است."
+    "حالت تیره: نوشته‌هایی که رنگ جداگانه نداشتند حالا رنگ روشن تم را می‌گیرند، نه سیاه؛ پس همهٔ نوشته‌ها روی پس‌زمینهٔ تیره خوانا هستند."
   ]
 }
