@@ -1,17 +1,17 @@
 {
-  "versionCode": 45,
-  "versionName": "1.0.44",
-  "apk": "NET-ANALYZER-1.0.44.apk",
-  "size": 14227190,
-  "sha256": "798ea2240afa636d678f5e2a26783fc6dc617ebc27be090f5a49a2464f7cd8ac",
+  "versionCode": 46,
+  "versionName": "1.0.45",
+  "apk": "NET-ANALYZER-1.0.45.apk",
+  "size": 14227194,
+  "sha256": "f5f83e6d340efd392295831bbfe995d550b582311269a86eb71c9b47b4597c56",
   "minSdk": 26,
-  "publishedAt": "2026-12-19",
+  "publishedAt": "2026-12-21",
   "notes": [
-    "Scanner devices tab shows found devices as a grid of type icons, four per row; tap a tile to see its full data.",
-    "A MAC button sits beside each device IP and checks the MAC on demand; when no source answers it says Not available."
+    "SSH and Telnet terminal: commands now leave the app on the first try. The socket write runs off the main thread, and a failed send shows an error and keeps the typed line.",
+    "The screen no longer goes under the keyboard: the app pads the content by the keyboard height even when the system reports no keyboard inset, and Android 8 to 10 keeps the resizable window layout."
   ],
   "notesFa": [
-    "قسمت دیوایس‌های اسکنر دستگاه‌ها را به شکل شبکه‌ای از نماد نوع دستگاه، چهار خانه در هر ردیف نشان می‌دهد؛ با زدن هر خانه داده‌های کامل آن دیده می‌شود.",
-    "کنار هر IP یک دکمهٔ MAC هست که با زدن آن مک بررسی می‌شود؛ اگر به دست نیاید «در دسترس نمی باشد» نمایش داده می‌شود."
+    "ترمینال SSH و Telnet: دستور از همان بار اول ارسال می‌شود. نوشتن روی سوکت بیرون از رشتهٔ اصلی انجام می‌شود و اگر ارسال نشود خطا نشان داده می‌شود و متن نوشته‌شده می‌ماند.",
+    "صفحه دیگر زیر کیبورد نمی‌رود: ارتفاع کیبورد از خود پنجره اندازه‌گیری می‌شود تا حتی وقتی سیستم اندازهٔ کیبورد را صفر گزارش می‌کند محتوا بالا بماند، و در اندروید ۸ تا ۱۰ چیدمان پنجرهٔ قابل‌تغییر اندازه حفظ می‌شود."
   ]
 }
