@@ -1,15 +1,17 @@
 {
-  "versionCode": 48,
-  "versionName": "1.0.47",
-  "apk": "NET-ANALYZER-1.0.47.apk",
-  "size": 14246234,
-  "sha256": "76ac4b1b273d2c576322328f6ca02286a37ff46ad20dd8beb830fbba9769d6fe",
+  "versionCode": 49,
+  "versionName": "1.0.48",
+  "apk": "NET-ANALYZER-1.0.48.apk",
+  "size": 14249806,
+  "sha256": "880f1acf47cd0c776d4f746f2ff85caae0128de37ff0e89d817108a44ddb2648",
   "minSdk": 26,
   "publishedAt": "2026-12-21",
   "notes": [
-    "Dark mode: texts without a color of their own now take the theme's light text color instead of black, so every label stays readable on the dark background."
+    "Updates now download and install inside the app: tap Download new version, then Install update. Android may ask you to allow NetALL to install apps the first time.",
+    "The downloaded file stays only in the app's private cache and is deleted automatically after the update."
   ],
   "notesFa": [
-    "حالت تیره: نوشته‌هایی که رنگ جداگانه نداشتند حالا رنگ روشن تم را می‌گیرند، نه سیاه؛ پس همهٔ نوشته‌ها روی پس‌زمینهٔ تیره خوانا هستند."
+    "به‌روزرسانی حالا در خود برنامه دانلود و نصب می‌شود: «دانلود نسخهٔ جدید» را بزن، بعد «نصب به‌روزرسانی». بار اول ممکن است اندروید اجازهٔ نصب برنامه برای NetALL را بخواهد.",
+    "فایل دانلودشده فقط در حافظهٔ موقت خصوصی برنامه می‌ماند و پس از به‌روزرسانی خودکار پاک می‌شود."
   ]
 }
