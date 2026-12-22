@@ -1,21 +1,27 @@
 {
-  "versionCode": 52,
-  "versionName": "1.0.51",
-  "apk": "NET-ANALYZER-1.0.51.apk",
-  "size": 14249806,
-  "sha256": "55a9cc062a3d1ff8392a9597af569b7d06d87666b91dcd479d14f8aaa87d71f9",
+  "versionCode": 53,
+  "versionName": "1.0.52",
+  "apk": "NET-ANALYZER-1.0.52.apk",
+  "size": 14292946,
+  "sha256": "f4776d9ac4e394be458559b90a1b0d2aec789488568dc82685eedf69ee005d14",
   "minSdk": 26,
-  "publishedAt": "2026-12-21",
+  "publishedAt": "2026-12-22",
   "notes": [
-    "Content, tab labels and buttons stay above the phone's navigation buttons. The app measures the bottom bar height from the window and pads with it when the system does not report it.",
-    "Splash screen: the 0/1 digits no longer overlap; columns and line spacing follow the glyph size.",
-    "The in-app guide card is now centered on screen so it never sits behind the phone's navigation buttons.",
-    "Settings screen: items are grouped into categories shown as icon tiles (4 per row); tapping a tile scrolls to that section."
+    "SSH/Telnet terminal: Termux-like black terminal with prompt and monospace output.",
+    "Terminal tabs: open, switch and close multiple sessions.",
+    "Extra keys row: Tab, Esc, Up, Down and Ctrl+C; command history with Up/Down.",
+    "Copy output, paste into the input, search output lines and change text size.",
+    "Export the terminal output to a text file and share it.",
+    "Host keys are saved on first connect and checked on later connections; a changed key stops the connection.",
+    "The session stays alive in the background, and the screen stays on while connected."
   ],
   "notesFa": [
-    "محتوا، نوشته‌های نوار پایین و دکمه‌ها دیگر زیر دکمه‌های ناوبری گوشی نمی‌روند. برنامه ارتفاع نوار پایین را از خود پنجره اندازه می‌گیرد و اگر سیستم آن را گزارش نکند، همان مقدار را فاصله می‌دهد.",
-    "صفحهٔ اسپلش: اعداد ۰ و ۱ دیگر روی هم نمی‌افتند؛ فاصلهٔ ستون‌ها و خط‌ها با اندازهٔ رقم‌ها تنظیم می‌شود.",
-    "کارت راهنمای داخل برنامه حالا در مرکز صفحه نمایش داده می‌شود تا هرگز زیر دکمه‌های ناوبری گوشی نرود.",
-    "صفحهٔ تنظیمات: آیتم‌ها به دسته‌ها گروه‌بندی شده و به صورت کاشی‌های نماددار (۴ تا در هر ردیف) نمایش داده می‌شوند؛ با زدن روی هر کاشی به آن بخش می‌روید."
+    "ترمینال SSH/Telnet: نمایشگر سیاه شبیه Termux با پرامپت و متن تک‌فاصله.",
+    "تب‌های ترمینال: باز کردن، جابه‌جایی و بستن چند نشست.",
+    "ردیف کلیدهای اضافی: Tab، Esc، Up، Down و Ctrl+C؛ تاریخچهٔ دستورها با بالا/پایین.",
+    "کپی خروجی، جای‌گذاری در ورودی، جستجو در خطوط خروجی و تغییر اندازهٔ متن.",
+    "ذخیرهٔ خروجی ترمینال در فایل متنی و اشتراک‌گذاری آن.",
+    "کلید میزبان در اولین اتصال ذخیره می‌شود و در اتصال‌های بعدی بررسی می‌شود؛ تغییر کلید اتصال را قطع می‌کند.",
+    "نشست در پس‌زمینه زنده می‌ماند و صفحه هنگام اتصال روشن می‌ماند."
   ]
 }
