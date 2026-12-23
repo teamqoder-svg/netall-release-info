@@ -1,19 +1,209 @@
 {
-  "versionCode": 54,
-  "versionName": "1.0.53",
-  "apk": "NET-ANALYZER-1.0.53.apk",
-  "size": 14295242,
-  "sha256": "07dbfb846d6632b677bde564ddf5a597b7170538ee5c4fe5246214e8e4653629",
+  "versionCode": 55,
+  "versionName": "1.0.54",
+  "apk": "NET-ANALYZER-1.0.54.apk",
+  "size": 14369298,
+  "sha256": "9169f2853f13bf51a58fe473dc9cbab70bc5e2dd9603cb1da73c497c7427aada",
   "minSdk": 26,
   "publishedAt": "2026-12-23",
   "notes": [
-    "Terminal service stops and its notification is removed after disconnect, app close, or a remote server/network disconnect.",
-    "Settings shows category tiles first and opens only the selected category.",
-    "Five new backgrounds: hex mesh, circuit traces, contour lines, data matrix and satellite orbits."
+    "Splash screen: slow gold 0/1 rain, a 10-second cold start and a fading Configuring… line.",
+    "Update dialog lists every version newer than the installed one, with the notes of each version.",
+    "New tools: bandwidth monitor, connection stability test, Wake-on-LAN and a Wi-Fi security card with WPS and DNS warnings.",
+    "Scanner compares each discovery with the previous scan and lists new and missing devices.",
+    "Network change alerts: notification when the connection drops, the Wi-Fi changes or the IP changes.",
+    "Reports can be saved as plain text (TXT) too."
   ],
   "notesFa": [
-    "سرویس ترمینال پس از قطع اتصال، بستن برنامه یا قطع شدن از سمت سرور/شبکه متوقف می‌شود و نوتیفیکیشن آن پاک می‌شود.",
-    "تنظیمات ابتدا فقط دسته‌بندی‌ها را نشان می‌دهد و با انتخاب هر دسته فقط موارد همان دسته باز می‌شود.",
-    "پنج پس‌زمینهٔ جدید: شبکهٔ شش‌ضلعی، مدار الکترونیکی، خطوط هم‌تراز، ماتریس داده و مدار ماهواره."
+    "اسپلش: بارون کند اعداد طلایی ۰/۱، شروع سرد ۱۰ ثانیه‌ای و نوشتهٔ کم‌رنگ و پررنگ «در حال پیکربندی…».",
+    "دیالوگ به‌روزرسانی همهٔ نسخه‌های جدیدتر از نسخهٔ نصب‌شده را با تغییرات هر نسخه نشان می‌دهد.",
+    "ابزارهای جدید: مانیتور پهنای باند، تست پایداری اتصال، Wake-on-LAN و کارت امنیت وای‌فای با WPS و هشدار DNS.",
+    "اسکنر هر کاوش را با اسکن قبلی مقایسه می‌کند و دستگاه‌های جدید و دیده‌نشده را نشان می‌دهد.",
+    "هشدار تغییر شبکه: اعلان هنگام قطع اتصال، تغییر وای‌فای یا تغییر IP.",
+    "گزارش‌ها حالا به صورت متن ساده (TXT) هم ذخیره می‌شوند."
+  ],
+  "history": [
+    {
+      "versionCode": 55,
+      "versionName": "1.0.54",
+      "publishedAt": "2026-12-23",
+      "notes": [
+        "Splash screen: slow gold 0/1 rain, a 10-second cold start and a fading Configuring… line.",
+        "Update dialog lists every version newer than the installed one, with the notes of each version.",
+        "New tools: bandwidth monitor, connection stability test, Wake-on-LAN and a Wi-Fi security card with WPS and DNS warnings.",
+        "Scanner compares each discovery with the previous scan and lists new and missing devices.",
+        "Network change alerts: notification when the connection drops, the Wi-Fi changes or the IP changes.",
+        "Reports can be saved as plain text (TXT) too."
+      ],
+      "notesFa": [
+        "اسپلش: بارون کند اعداد طلایی ۰/۱، شروع سرد ۱۰ ثانیه‌ای و نوشتهٔ کم‌رنگ و پررنگ «در حال پیکربندی…».",
+        "دیالوگ به‌روزرسانی همهٔ نسخه‌های جدیدتر از نسخهٔ نصب‌شده را با تغییرات هر نسخه نشان می‌دهد.",
+        "ابزارهای جدید: مانیتور پهنای باند، تست پایداری اتصال، Wake-on-LAN و کارت امنیت وای‌فای با WPS و هشدار DNS.",
+        "اسکنر هر کاوش را با اسکن قبلی مقایسه می‌کند و دستگاه‌های جدید و دیده‌نشده را نشان می‌دهد.",
+        "هشدار تغییر شبکه: اعلان هنگام قطع اتصال، تغییر وای‌فای یا تغییر IP.",
+        "گزارش‌ها حالا به صورت متن ساده (TXT) هم ذخیره می‌شوند."
+      ]
+    },
+    {
+      "versionCode": 54,
+      "versionName": "1.0.53",
+      "publishedAt": "2026-12-23",
+      "notes": [
+        "Terminal service stops and its notification is removed after disconnect, app close, or a remote server/network disconnect.",
+        "Settings shows category tiles first and opens only the selected category.",
+        "Five new backgrounds: hex mesh, circuit traces, contour lines, data matrix and satellite orbits."
+      ],
+      "notesFa": [
+        "سرویس ترمینال پس از قطع اتصال، بستن برنامه یا قطع شدن از سمت سرور/شبکه متوقف می‌شود و نوتیفیکیشن آن پاک می‌شود.",
+        "تنظیمات ابتدا فقط دسته‌بندی‌ها را نشان می‌دهد و با انتخاب هر دسته فقط موارد همان دسته باز می‌شود.",
+        "پنج پس‌زمینهٔ جدید: شبکهٔ شش‌ضلعی، مدار الکترونیکی، خطوط هم‌تراز، ماتریس داده و مدار ماهواره."
+      ]
+    },
+    {
+      "versionCode": 53,
+      "versionName": "1.0.52",
+      "publishedAt": "2026-12-22",
+      "notes": [
+        "SSH/Telnet terminal: Termux-like black terminal with prompt and monospace output.",
+        "Terminal tabs: open, switch and close multiple sessions.",
+        "Extra keys row: Tab, Esc, Up, Down and Ctrl+C; command history with Up/Down.",
+        "Copy output, paste into the input, search output lines and change text size.",
+        "Export the terminal output to a text file and share it.",
+        "Host keys are saved on first connect and checked on later connections; a changed key stops the connection.",
+        "The session stays alive in the background, and the screen stays on while connected."
+      ],
+      "notesFa": [
+        "ترمینال SSH/Telnet: نمایشگر سیاه شبیه Termux با پرامپت و متن تک‌فاصله.",
+        "تب‌های ترمینال: باز کردن، جابه‌جایی و بستن چند نشست.",
+        "ردیف کلیدهای اضافی: Tab، Esc، Up، Down و Ctrl+C؛ تاریخچهٔ دستورها با بالا/پایین.",
+        "کپی خروجی، جای‌گذاری در ورودی، جستجو در خطوط خروجی و تغییر اندازهٔ متن.",
+        "ذخیرهٔ خروجی ترمینال در فایل متنی و اشتراک‌گذاری آن.",
+        "کلید میزبان در اولین اتصال ذخیره می‌شود و در اتصال‌های بعدی بررسی می‌شود؛ تغییر کلید اتصال را قطع می‌کند.",
+        "نشست در پس‌زمینه زنده می‌ماند و صفحه هنگام اتصال روشن می‌ماند."
+      ]
+    },
+    {
+      "versionCode": 52,
+      "versionName": "1.0.51",
+      "publishedAt": "2026-12-21",
+      "notes": [
+        "Content, tab labels and buttons stay above the phone's navigation buttons. The app measures the bottom bar height from the window and pads with it when the system does not report it.",
+        "Splash screen: the 0/1 digits no longer overlap; columns and line spacing follow the glyph size.",
+        "The in-app guide card is now centered on screen so it never sits behind the phone's navigation buttons.",
+        "Settings screen: items are grouped into categories shown as icon tiles (4 per row); tapping a tile scrolls to that section."
+      ],
+      "notesFa": [
+        "محتوا، نوشته‌های نوار پایین و دکمه‌ها دیگر زیر دکمه‌های ناوبری گوشی نمی‌روند. برنامه ارتفاع نوار پایین را از خود پنجره اندازه می‌گیرد و اگر سیستم آن را گزارش نکند، همان مقدار را فاصله می‌دهد.",
+        "صفحهٔ اسپلش: اعداد ۰ و ۱ دیگر روی هم نمی‌افتند؛ فاصلهٔ ستون‌ها و خط‌ها با اندازهٔ رقم‌ها تنظیم می‌شود.",
+        "کارت راهنمای داخل برنامه حالا در مرکز صفحه نمایش داده می‌شود تا هرگز زیر دکمه‌های ناوبری گوشی نرود.",
+        "صفحهٔ تنظیمات: آیتم‌ها به دسته‌ها گروه‌بندی شده و به صورت کاشی‌های نماددار (۴ تا در هر ردیف) نمایش داده می‌شوند؛ با زدن روی هر کاشی به آن بخش می‌روید."
+      ]
+    },
+    {
+      "versionCode": 51,
+      "versionName": "1.0.50",
+      "publishedAt": "2026-12-21",
+      "notes": [
+        "Content, tab labels and buttons stay above the phone's navigation buttons. The app measures the bottom bar height from the window and pads with it when the system does not report it.",
+        "Splash screen: the 0/1 digits no longer overlap; columns and line spacing follow the glyph size.",
+        "The in-app guide card is now centered on screen so it never sits behind the phone's navigation buttons."
+      ],
+      "notesFa": [
+        "محتوا، نوشته‌های نوار پایین و دکمه‌ها دیگر زیر دکمه‌های ناوبری گوشی نمی‌روند. برنامه ارتفاع نوار پایین را از خود پنجره اندازه می‌گیرد و اگر سیستم آن را گزارش نکند، همان مقدار را فاصله می‌دهد.",
+        "صفحهٔ اسپلش: اعداد ۰ و ۱ دیگر روی هم نمی‌افتند؛ فاصلهٔ ستون‌ها و خط‌ها با اندازهٔ رقم‌ها تنظیم می‌شود.",
+        "کارت راهنمای داخل برنامه حالا در مرکز صفحه نمایش داده می‌شود تا هرگز زیر دکمه‌های ناوبری گوشی نرود."
+      ]
+    },
+    {
+      "versionCode": 50,
+      "versionName": "1.0.49",
+      "publishedAt": "2026-12-21",
+      "notes": [
+        "Content, tab labels and buttons stay above the phone's navigation buttons. The app measures the bottom bar height from the window and pads with it when the system does not report it.",
+        "Splash screen: the 0/1 digits no longer overlap; columns and line spacing follow the glyph size.",
+        "The in-app guide card now stays fully above the phone's navigation buttons."
+      ],
+      "notesFa": [
+        "محتوا، نوشته‌های نوار پایین و دکمه‌ها دیگر زیر دکمه‌های ناوبری گوشی نمی‌روند. برنامه ارتفاع نوار پایین را از خود پنجره اندازه می‌گیرد و اگر سیستم آن را گزارش نکند، همان مقدار را فاصله می‌دهد.",
+        "صفحهٔ اسپلش: اعداد ۰ و ۱ دیگر روی هم نمی‌افتند؛ فاصلهٔ ستون‌ها و خط‌ها با اندازهٔ رقم‌ها تنظیم می‌شود.",
+        "کارت راهنمای داخل برنامه حالا کامل بالای دکمه‌های ناوبری گوشی دیده می‌شود."
+      ]
+    },
+    {
+      "versionCode": 49,
+      "versionName": "1.0.48",
+      "publishedAt": "2026-12-21",
+      "notes": [
+        "Updates now download and install inside the app: tap Download new version, then Install update. Android may ask you to allow NetALL to install apps the first time.",
+        "The downloaded file stays only in the app's private cache and is deleted automatically after the update."
+      ],
+      "notesFa": [
+        "به‌روزرسانی حالا در خود برنامه دانلود و نصب می‌شود: «دانلود نسخهٔ جدید» را بزن، بعد «نصب به‌روزرسانی». بار اول ممکن است اندروید اجازهٔ نصب برنامه برای NetALL را بخواهد.",
+        "فایل دانلودشده فقط در حافظهٔ موقت خصوصی برنامه می‌ماند و پس از به‌روزرسانی خودکار پاک می‌شود."
+      ]
+    },
+    {
+      "versionCode": 48,
+      "versionName": "1.0.47",
+      "publishedAt": "2026-12-21",
+      "notes": [
+        "Dark mode: texts without a color of their own now take the theme's light text color instead of black, so every label stays readable on the dark background."
+      ],
+      "notesFa": [
+        "حالت تیره: نوشته‌هایی که رنگ جداگانه نداشتند حالا رنگ روشن تم را می‌گیرند، نه سیاه؛ پس همهٔ نوشته‌ها روی پس‌زمینهٔ تیره خوانا هستند."
+      ]
+    },
+    {
+      "versionCode": 47,
+      "versionName": "1.0.46",
+      "publishedAt": "2026-12-21",
+      "notes": [
+        "Settings, Appearance has a new Background choice with five network themes: Network grid, Radar, Signal waves, Network map and Frequency spectrum. A preview shows the selected one.",
+        "The background is saved with your settings, is included in settings export, and follows dark and light mode."
+      ],
+      "notesFa": [
+        "در تنظیمات، بخش ظاهر و زبان، گزینهٔ «پس‌زمینه» اضافه شد با پنج طرح شبکه‌ای: شبکه، رادار، موج سیگنال، نقشهٔ شبکه و طیف فرکانس. پیش‌نمایش طرح انتخاب‌شده را نشان می‌دهد.",
+        "پس‌زمینه با تنظیمات ذخیره می‌شود، در خروجی تنظیمات می‌آید و با تم تیره و روشن هماهنگ است."
+      ]
+    },
+    {
+      "versionCode": 46,
+      "versionName": "1.0.45",
+      "publishedAt": "2026-12-21",
+      "notes": [
+        "SSH and Telnet terminal: commands now leave the app on the first try. The socket write runs off the main thread, and a failed send shows an error and keeps the typed line.",
+        "The screen no longer goes under the keyboard: the app pads the content by the keyboard height even when the system reports no keyboard inset, and Android 8 to 10 keeps the resizable window layout."
+      ],
+      "notesFa": [
+        "ترمینال SSH و Telnet: دستور از همان بار اول ارسال می‌شود. نوشتن روی سوکت بیرون از رشتهٔ اصلی انجام می‌شود و اگر ارسال نشود خطا نشان داده می‌شود و متن نوشته‌شده می‌ماند.",
+        "صفحه دیگر زیر کیبورد نمی‌رود: ارتفاع کیبورد از خود پنجره اندازه‌گیری می‌شود تا حتی وقتی سیستم اندازهٔ کیبورد را صفر گزارش می‌کند محتوا بالا بماند، و در اندروید ۸ تا ۱۰ چیدمان پنجرهٔ قابل‌تغییر اندازه حفظ می‌شود."
+      ]
+    },
+    {
+      "versionCode": 45,
+      "versionName": "1.0.44",
+      "publishedAt": "2026-12-19",
+      "notes": [
+        "Scanner devices tab shows found devices as a grid of type icons, four per row; tap a tile to see its full data.",
+        "A MAC button sits beside each device IP and checks the MAC on demand; when no source answers it says Not available."
+      ],
+      "notesFa": [
+        "قسمت دیوایس‌های اسکنر دستگاه‌ها را به شکل شبکه‌ای از نماد نوع دستگاه، چهار خانه در هر ردیف نشان می‌دهد؛ با زدن هر خانه داده‌های کامل آن دیده می‌شود.",
+        "کنار هر IP یک دکمهٔ MAC هست که با زدن آن مک بررسی می‌شود؛ اگر به دست نیاید «در دسترس نمی باشد» نمایش داده می‌شود."
+      ]
+    },
+    {
+      "versionCode": 44,
+      "versionName": "1.0.43",
+      "publishedAt": "2026-12-19",
+      "notes": [
+        "Screen content stays above the system navigation buttons on every screen.",
+        "New app background with a gradient, soft color glows and a faint network grid."
+      ],
+      "notesFa": [
+        "محتوای صفحه‌ها دیگر زیر دکمه‌های ناوبری گوشی (بک، هوم و برنامه‌ها) نمی‌رود.",
+        "پس‌زمینهٔ جدید برنامه با گرادیان، نورهای رنگی ملایم و شبکهٔ کم‌رنگ."
+      ]
+    }
   ]
 }
