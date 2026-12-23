@@ -1,27 +1,19 @@
 {
-  "versionCode": 53,
-  "versionName": "1.0.52",
-  "apk": "NET-ANALYZER-1.0.52.apk",
-  "size": 14292946,
-  "sha256": "f4776d9ac4e394be458559b90a1b0d2aec789488568dc82685eedf69ee005d14",
+  "versionCode": 54,
+  "versionName": "1.0.53",
+  "apk": "NET-ANALYZER-1.0.53.apk",
+  "size": 14295242,
+  "sha256": "07dbfb846d6632b677bde564ddf5a597b7170538ee5c4fe5246214e8e4653629",
   "minSdk": 26,
-  "publishedAt": "2026-12-22",
+  "publishedAt": "2026-12-23",
   "notes": [
-    "SSH/Telnet terminal: Termux-like black terminal with prompt and monospace output.",
-    "Terminal tabs: open, switch and close multiple sessions.",
-    "Extra keys row: Tab, Esc, Up, Down and Ctrl+C; command history with Up/Down.",
-    "Copy output, paste into the input, search output lines and change text size.",
-    "Export the terminal output to a text file and share it.",
-    "Host keys are saved on first connect and checked on later connections; a changed key stops the connection.",
-    "The session stays alive in the background, and the screen stays on while connected."
+    "Terminal service stops and its notification is removed after disconnect, app close, or a remote server/network disconnect.",
+    "Settings shows category tiles first and opens only the selected category.",
+    "Five new backgrounds: hex mesh, circuit traces, contour lines, data matrix and satellite orbits."
   ],
   "notesFa": [
-    "ترمینال SSH/Telnet: نمایشگر سیاه شبیه Termux با پرامپت و متن تک‌فاصله.",
-    "تب‌های ترمینال: باز کردن، جابه‌جایی و بستن چند نشست.",
-    "ردیف کلیدهای اضافی: Tab، Esc، Up، Down و Ctrl+C؛ تاریخچهٔ دستورها با بالا/پایین.",
-    "کپی خروجی، جای‌گذاری در ورودی، جستجو در خطوط خروجی و تغییر اندازهٔ متن.",
-    "ذخیرهٔ خروجی ترمینال در فایل متنی و اشتراک‌گذاری آن.",
-    "کلید میزبان در اولین اتصال ذخیره می‌شود و در اتصال‌های بعدی بررسی می‌شود؛ تغییر کلید اتصال را قطع می‌کند.",
-    "نشست در پس‌زمینه زنده می‌ماند و صفحه هنگام اتصال روشن می‌ماند."
+    "سرویس ترمینال پس از قطع اتصال، بستن برنامه یا قطع شدن از سمت سرور/شبکه متوقف می‌شود و نوتیفیکیشن آن پاک می‌شود.",
+    "تنظیمات ابتدا فقط دسته‌بندی‌ها را نشان می‌دهد و با انتخاب هر دسته فقط موارد همان دسته باز می‌شود.",
+    "پنج پس‌زمینهٔ جدید: شبکهٔ شش‌ضلعی، مدار الکترونیکی، خطوط هم‌تراز، ماتریس داده و مدار ماهواره."
   ]
 }
