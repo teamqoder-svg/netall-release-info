@@ -1,28 +1,29 @@
 {
-  "versionCode": 55,
-  "versionName": "1.0.54",
-  "apk": "NET-ANALYZER-1.0.54.apk",
+  "versionCode": 56,
+  "versionName": "1.0.55",
+  "apk": "NET-ANALYZER-1.0.55.apk",
   "size": 14369298,
-  "sha256": "9169f2853f13bf51a58fe473dc9cbab70bc5e2dd9603cb1da73c497c7427aada",
+  "sha256": "8e4db301fd88f110748d38c3d986f5a2d3d5a7a8cbc0c06b1efaca249a53b40b",
   "minSdk": 26,
-  "publishedAt": "2026-12-23",
+  "publishedAt": "2026-12-24",
   "notes": [
-    "Splash screen: slow gold 0/1 rain, a 10-second cold start and a fading Configuring… line.",
-    "Update dialog lists every version newer than the installed one, with the notes of each version.",
-    "New tools: bandwidth monitor, connection stability test, Wake-on-LAN and a Wi-Fi security card with WPS and DNS warnings.",
-    "Scanner compares each discovery with the previous scan and lists new and missing devices.",
-    "Network change alerts: notification when the connection drops, the Wi-Fi changes or the IP changes.",
-    "Reports can be saved as plain text (TXT) too."
+    "Splash screen: the 0/1 digits now fall fast as one continuous chain that sways side to side like a wave."
   ],
   "notesFa": [
-    "اسپلش: بارون کند اعداد طلایی ۰/۱، شروع سرد ۱۰ ثانیه‌ای و نوشتهٔ کم‌رنگ و پررنگ «در حال پیکربندی…».",
-    "دیالوگ به‌روزرسانی همهٔ نسخه‌های جدیدتر از نسخهٔ نصب‌شده را با تغییرات هر نسخه نشان می‌دهد.",
-    "ابزارهای جدید: مانیتور پهنای باند، تست پایداری اتصال، Wake-on-LAN و کارت امنیت وای‌فای با WPS و هشدار DNS.",
-    "اسکنر هر کاوش را با اسکن قبلی مقایسه می‌کند و دستگاه‌های جدید و دیده‌نشده را نشان می‌دهد.",
-    "هشدار تغییر شبکه: اعلان هنگام قطع اتصال، تغییر وای‌فای یا تغییر IP.",
-    "گزارش‌ها حالا به صورت متن ساده (TXT) هم ذخیره می‌شوند."
+    "اسپلش: اعداد ۰/۱ حالا سریع و به صورت یک زنجیرهٔ پیوسته پایین می‌آیند و مثل موج به چپ و راست خم می‌شوند."
   ],
   "history": [
+    {
+      "versionCode": 56,
+      "versionName": "1.0.55",
+      "publishedAt": "2026-12-24",
+      "notes": [
+        "Splash screen: the 0/1 digits now fall fast as one continuous chain that sways side to side like a wave."
+      ],
+      "notesFa": [
+        "اسپلش: اعداد ۰/۱ حالا سریع و به صورت یک زنجیرهٔ پیوسته پایین می‌آیند و مثل موج به چپ و راست خم می‌شوند."
+      ]
+    },
     {
       "versionCode": 55,
       "versionName": "1.0.54",
@@ -190,19 +191,6 @@
       "notesFa": [
         "قسمت دیوایس‌های اسکنر دستگاه‌ها را به شکل شبکه‌ای از نماد نوع دستگاه، چهار خانه در هر ردیف نشان می‌دهد؛ با زدن هر خانه داده‌های کامل آن دیده می‌شود.",
         "کنار هر IP یک دکمهٔ MAC هست که با زدن آن مک بررسی می‌شود؛ اگر به دست نیاید «در دسترس نمی باشد» نمایش داده می‌شود."
-      ]
-    },
-    {
-      "versionCode": 44,
-      "versionName": "1.0.43",
-      "publishedAt": "2026-12-19",
-      "notes": [
-        "Screen content stays above the system navigation buttons on every screen.",
-        "New app background with a gradient, soft color glows and a faint network grid."
-      ],
-      "notesFa": [
-        "محتوای صفحه‌ها دیگر زیر دکمه‌های ناوبری گوشی (بک، هوم و برنامه‌ها) نمی‌رود.",
-        "پس‌زمینهٔ جدید برنامه با گرادیان، نورهای رنگی ملایم و شبکهٔ کم‌رنگ."
       ]
     }
   ]
