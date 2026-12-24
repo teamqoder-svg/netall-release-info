@@ -1,18 +1,73 @@
 {
-  "versionCode": 56,
-  "versionName": "1.0.55",
-  "apk": "NET-ANALYZER-1.0.55.apk",
-  "size": 14369298,
-  "sha256": "8e4db301fd88f110748d38c3d986f5a2d3d5a7a8cbc0c06b1efaca249a53b40b",
+  "versionCode": 57,
+  "versionName": "1.0.56",
+  "apk": "NET-ANALYZER-1.0.56.apk",
+  "size": 3207701,
+  "sha256": "297f0d15421ffe8939db872018443b07a999c3a27eb78f643e2139e3aaabdd54",
   "minSdk": 26,
   "publishedAt": "2026-12-24",
   "notes": [
-    "Splash screen: the 0/1 digits now fall fast as one continuous chain that sways side to side like a wave."
+    "Background bandwidth monitor saves device traffic every 15 minutes, even with the screen off.",
+    "Scanner: give discovered devices your own name; the name shows on the grid and the device card.",
+    "Speed test: history of the last 30 tests and an optional custom server URL.",
+    "Diagnostics: multi-target ping runs several hosts at the same time.",
+    "Automatic test schedule: periodic ping in the background with a chosen interval and target.",
+    "Wi-Fi channels: channel congestion test pings the router and combines latency, jitter and loss with channel load.",
+    "Port scan: detects the service version from SSH, HTTP, FTP, SMTP and database banners.",
+    "Settings can be restored from a text file.",
+    "History shows more entries on demand; DNS and WHOIS results are cached for their TTL.",
+    "The splash screen and animations follow the system reduce-motion setting.",
+    "R8 code and resource shrinking make the APK much smaller (about 3.2 MB instead of 13.7 MB).",
+    "New home screen widget with the last speed test, last ping and device count."
   ],
   "notesFa": [
-    "اسپلش: اعداد ۰/۱ حالا سریع و به صورت یک زنجیرهٔ پیوسته پایین می‌آیند و مثل موج به چپ و راست خم می‌شوند."
+    "مانیتور پهنای باند پس‌زمینه هر ۱۵ دقیقه ترافیک دستگاه را حتی با خاموش بودن صفحه ذخیره می‌کند.",
+    "اسکنر: می‌توانید برای دستگاه‌های پیداشده نام دلخواه بگذارید؛ نام روی شبکه و کارت دستگاه دیده می‌شود.",
+    "تست سرعت: سابقهٔ ۳۰ تست آخر و آدرس سرور دلخواه.",
+    "عیب‌یابی: پینگ چندمقصدی چند میزبان را هم‌زمان اجرا می‌کند.",
+    "برنامه‌ریز تست خودکار: پینگ دوره‌ای در پس‌زمینه با فاصله و هدف دلخواه.",
+    "کانال‌های وای‌فای: تست شلوغی کانال با پینگ روتر و ترکیب تأخیر، جیتر و افت بسته با بار کانال.",
+    "اسکن پورت: نسخهٔ سرویس را از بنر SSH، HTTP، FTP، SMTP و دیتابیس تشخیص می‌دهد.",
+    "تنظیمات را می‌توان از فایل متنی بازیابی کرد.",
+    "تاریخچه با دکمهٔ «نمایش بیشتر» موارد بیشتری نشان می‌دهد؛ نتیجهٔ DNS و WHOIS تا پایان TTL ذخیره می‌شود.",
+    "صفحهٔ اسپلش و انیمیشن‌ها تنظیم کاهش انیمیشن سیستم را رعایت می‌کنند.",
+    "فشرده‌سازی کد و منابع با R8 حجم APK را خیلی کم کرد (حدود ۳٫۲ مگابایت به جای ۱۳٫۷ مگابایت).",
+    "ویجت جدید صفحهٔ اصلی با آخرین تست سرعت، آخرین پینگ و تعداد دستگاه‌ها."
   ],
   "history": [
+    {
+      "versionCode": 57,
+      "versionName": "1.0.56",
+      "publishedAt": "2026-12-24",
+      "notes": [
+        "Background bandwidth monitor saves device traffic every 15 minutes, even with the screen off.",
+        "Scanner: give discovered devices your own name; the name shows on the grid and the device card.",
+        "Speed test: history of the last 30 tests and an optional custom server URL.",
+        "Diagnostics: multi-target ping runs several hosts at the same time.",
+        "Automatic test schedule: periodic ping in the background with a chosen interval and target.",
+        "Wi-Fi channels: channel congestion test pings the router and combines latency, jitter and loss with channel load.",
+        "Port scan: detects the service version from SSH, HTTP, FTP, SMTP and database banners.",
+        "Settings can be restored from a text file.",
+        "History shows more entries on demand; DNS and WHOIS results are cached for their TTL.",
+        "The splash screen and animations follow the system reduce-motion setting.",
+        "R8 code and resource shrinking make the APK much smaller (about 3.2 MB instead of 13.7 MB).",
+        "New home screen widget with the last speed test, last ping and device count."
+      ],
+      "notesFa": [
+        "مانیتور پهنای باند پس‌زمینه هر ۱۵ دقیقه ترافیک دستگاه را حتی با خاموش بودن صفحه ذخیره می‌کند.",
+        "اسکنر: می‌توانید برای دستگاه‌های پیداشده نام دلخواه بگذارید؛ نام روی شبکه و کارت دستگاه دیده می‌شود.",
+        "تست سرعت: سابقهٔ ۳۰ تست آخر و آدرس سرور دلخواه.",
+        "عیب‌یابی: پینگ چندمقصدی چند میزبان را هم‌زمان اجرا می‌کند.",
+        "برنامه‌ریز تست خودکار: پینگ دوره‌ای در پس‌زمینه با فاصله و هدف دلخواه.",
+        "کانال‌های وای‌فای: تست شلوغی کانال با پینگ روتر و ترکیب تأخیر، جیتر و افت بسته با بار کانال.",
+        "اسکن پورت: نسخهٔ سرویس را از بنر SSH، HTTP، FTP، SMTP و دیتابیس تشخیص می‌دهد.",
+        "تنظیمات را می‌توان از فایل متنی بازیابی کرد.",
+        "تاریخچه با دکمهٔ «نمایش بیشتر» موارد بیشتری نشان می‌دهد؛ نتیجهٔ DNS و WHOIS تا پایان TTL ذخیره می‌شود.",
+        "صفحهٔ اسپلش و انیمیشن‌ها تنظیم کاهش انیمیشن سیستم را رعایت می‌کنند.",
+        "فشرده‌سازی کد و منابع با R8 حجم APK را خیلی کم کرد (حدود ۳٫۲ مگابایت به جای ۱۳٫۷ مگابایت).",
+        "ویجت جدید صفحهٔ اصلی با آخرین تست سرعت، آخرین پینگ و تعداد دستگاه‌ها."
+      ]
+    },
     {
       "versionCode": 56,
       "versionName": "1.0.55",
@@ -178,19 +233,6 @@
       "notesFa": [
         "ترمینال SSH و Telnet: دستور از همان بار اول ارسال می‌شود. نوشتن روی سوکت بیرون از رشتهٔ اصلی انجام می‌شود و اگر ارسال نشود خطا نشان داده می‌شود و متن نوشته‌شده می‌ماند.",
         "صفحه دیگر زیر کیبورد نمی‌رود: ارتفاع کیبورد از خود پنجره اندازه‌گیری می‌شود تا حتی وقتی سیستم اندازهٔ کیبورد را صفر گزارش می‌کند محتوا بالا بماند، و در اندروید ۸ تا ۱۰ چیدمان پنجرهٔ قابل‌تغییر اندازه حفظ می‌شود."
-      ]
-    },
-    {
-      "versionCode": 45,
-      "versionName": "1.0.44",
-      "publishedAt": "2026-12-19",
-      "notes": [
-        "Scanner devices tab shows found devices as a grid of type icons, four per row; tap a tile to see its full data.",
-        "A MAC button sits beside each device IP and checks the MAC on demand; when no source answers it says Not available."
-      ],
-      "notesFa": [
-        "قسمت دیوایس‌های اسکنر دستگاه‌ها را به شکل شبکه‌ای از نماد نوع دستگاه، چهار خانه در هر ردیف نشان می‌دهد؛ با زدن هر خانه داده‌های کامل آن دیده می‌شود.",
-        "کنار هر IP یک دکمهٔ MAC هست که با زدن آن مک بررسی می‌شود؛ اگر به دست نیاید «در دسترس نمی باشد» نمایش داده می‌شود."
       ]
     }
   ]
