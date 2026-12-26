@@ -1,1 +1,243 @@
-{"versionCode":58,"versionName":"1.0.57","apk":"NET-ANALYZER-1.0.57.apk","size":3237549,"sha256":"5fe4150d8894f5bb3639d2658720fc58f889fa1afb72060959403e6072cd9ae0","minSdk":26,"publishedAt":"2026-12-26","notes":["Automatic history cleanup: the retention slider deletes older rows now and at every start; the database size is shown in Settings > Storage.","Scheduler: several targets (comma or line separated) and a notification when a target does not answer.","Network change alerts in the background with a periodic check and notification.","Share plain-text reports from the multi-target ping and the channel congestion test.","Widget: refresh button, last update time and next scheduled test time.","Accessibility: setting categories announce their selected state; localized units for days and minutes.","Room database schema exported; JVM tests added for target parsing, congestion rules, retention and SSH host keys; GitHub Actions runs the tests.","Release helper script (scripts/release.py) bumps the version and updates every version file from the built APK, then uploads it.","The app, workers and widget share one database connection and keep data on schema mismatch instead of clearing it.","SSH host keys use trust on first use: the first fingerprint is saved and a changed key blocks the connection."],"notesFa":["پاک‌سازی خودکار تاریخچه: اسلایدر نگهداری ردیف‌های قدیمی‌تر را همین حالا و در هر شروع برنامه پاک می‌کند؛ حجم دیتابیس در تنظیمات > ذخیره‌سازی دیده می‌شود.","برنامه‌ریز: چند هدف (با ویرگول یا خط جدید) و اعلان وقتی هدفی پاسخ ندهد.","اعلان تغییر شبکه در پس‌زمینه با بررسی دوره‌ای و اعلان.","اشتراک گزارش متنی از پینگ چندمقصدی و تست شلوغی کانال.","ویجت: دکمهٔ به‌روزرسانی، زمان آخرین به‌روزرسانی و زمان تست زمان‌بندی‌شدهٔ بعدی.","دسترس‌پذیری: دسته‌های تنظیمات حالت انتخاب‌شده را اعلام می‌کنند؛ یکاهای روز و دقیقه محلی شدند.","اسکیمای دیتابیس Room صادر شد؛ تست‌های JVM برای تجزیهٔ هدف‌ها، قواعد شلوغی، نگهداری تاریخچه و کلید میزبان SSH اضافه شد و GitHub Actions تست‌ها را اجرا می‌کند.","اسکریپت انتشار (scripts/release.py) نسخه را بالا می‌برد، همهٔ فایل‌های نسخه را از APK ساخته‌شده به‌روز می‌کند و آن را آپلود می‌کند.","برنامه، ورکرها و ویجت یک اتصال دیتابیس مشترک دارند و در ناسازگاری اسکیما داده را پاک نمی‌کنند.","کلید میزبان SSH با اعتماد در اولین اتصال: اثرانگشت اول ذخیره می‌شود و تغییر کلید جلوی اتصال را می‌گیرد."],"history":[{"versionCode":58,"versionName":"1.0.57","publishedAt":"2026-12-26","notes":["Automatic history cleanup: the retention slider deletes older rows now and at every start; the database size is shown in Settings > Storage.","Scheduler: several targets (comma or line separated) and a notification when a target does not answer.","Network change alerts in the background with a periodic check and notification.","Share plain-text reports from the multi-target ping and the channel congestion test.","Widget: refresh button, last update time and next scheduled test time.","Accessibility: setting categories announce their selected state; localized units for days and minutes.","Room database schema exported; JVM tests added for target parsing, congestion rules, retention and SSH host keys; GitHub Actions runs the tests.","Release helper script (scripts/release.py) bumps the version and updates every version file from the built APK, then uploads it.","The app, workers and widget share one database connection and keep data on schema mismatch instead of clearing it.","SSH host keys use trust on first use: the first fingerprint is saved and a changed key blocks the connection."],"notesFa":["پاک‌سازی خودکار تاریخچه: اسلایدر نگهداری ردیف‌های قدیمی‌تر را همین حالا و در هر شروع برنامه پاک می‌کند؛ حجم دیتابیس در تنظیمات > ذخیره‌سازی دیده می‌شود.","برنامه‌ریز: چند هدف (با ویرگول یا خط جدید) و اعلان وقتی هدفی پاسخ ندهد.","اعلان تغییر شبکه در پس‌زمینه با بررسی دوره‌ای و اعلان.","اشتراک گزارش متنی از پینگ چندمقصدی و تست شلوغی کانال.","ویجت: دکمهٔ به‌روزرسانی، زمان آخرین به‌روزرسانی و زمان تست زمان‌بندی‌شدهٔ بعدی.","دسترس‌پذیری: دسته‌های تنظیمات حالت انتخاب‌شده را اعلام می‌کنند؛ یکاهای روز و دقیقه محلی شدند.","اسکیمای دیتابیس Room صادر شد؛ تست‌های JVM برای تجزیهٔ هدف‌ها، قواعد شلوغی، نگهداری تاریخچه و کلید میزبان SSH اضافه شد و GitHub Actions تست‌ها را اجرا می‌کند.","اسکریپت انتشار (scripts/release.py) نسخه را بالا می‌برد، همهٔ فایل‌های نسخه را از APK ساخته‌شده به‌روز می‌کند و آن را آپلود می‌کند.","برنامه، ورکرها و ویجت یک اتصال دیتابیس مشترک دارند و در ناسازگاری اسکیما داده را پاک نمی‌کنند.","کلید میزبان SSH با اعتماد در اولین اتصال: اثرانگشت اول ذخیره می‌شود و تغییر کلید جلوی اتصال را می‌گیرد."]},{"versionCode":57,"versionName":"1.0.56","publishedAt":"2026-12-24","notes":["Background bandwidth monitor saves device traffic every 15 minutes, even with the screen off.","Scanner: give discovered devices your own name; the name shows on the grid and the device card.","Speed test: history of the last 30 tests and an optional custom server URL.","Diagnostics: multi-target ping runs several hosts at the same time.","Automatic test schedule: periodic ping in the background with a chosen interval and target.","Wi-Fi channels: channel congestion test pings the router and combines latency, jitter and loss with channel load.","Port scan: detects the service version from SSH, HTTP, FTP, SMTP and database banners.","Settings can be restored from a text file.","History shows more entries on demand; DNS and WHOIS results are cached for their TTL.","The splash screen and animations follow the system reduce-motion setting.","R8 code and resource shrinking make the APK much smaller (about 3.2 MB instead of 13.7 MB).","New home screen widget with the last speed test, last ping and device count."],"notesFa":["مانیتور پهنای باند پس‌زمینه هر ۱۵ دقیقه ترافیک دستگاه را حتی با خاموش بودن صفحه ذخیره می‌کند.","اسکنر: می‌توانید برای دستگاه‌های پیداشده نام دلخواه بگذارید؛ نام روی شبکه و کارت دستگاه دیده می‌شود.","تست سرعت: سابقهٔ ۳۰ تست آخر و آدرس سرور دلخواه.","عیب‌یابی: پینگ چندمقصدی چند میزبان را هم‌زمان اجرا می‌کند.","برنامه‌ریز تست خودکار: پینگ دوره‌ای در پس‌زمینه با فاصله و هدف دلخواه.","کانال‌های وای‌فای: تست شلوغی کانال با پینگ روتر و ترکیب تأخیر، جیتر و افت بسته با بار کانال.","اسکن پورت: نسخهٔ سرویس را از بنر SSH، HTTP، FTP، SMTP و دیتابیس تشخیص می‌دهد.","تنظیمات را می‌توان از فایل متنی بازیابی کرد.","تاریخچه با دکمهٔ «نمایش بیشتر» موارد بیشتری نشان می‌دهد؛ نتیجهٔ DNS و WHOIS تا پایان TTL ذخیره می‌شود.","صفحهٔ اسپلش و انیمیشن‌ها تنظیم کاهش انیمیشن سیستم را رعایت می‌کنند.","فشرده‌سازی کد و منابع با R8 حجم APK را خیلی کم کرد (حدود ۳٫۲ مگابایت به جای ۱۳٫۷ مگابایت).","ویجت جدید صفحهٔ اصلی با آخرین تست سرعت، آخرین پینگ و تعداد دستگاه‌ها."]},{"versionCode":56,"versionName":"1.0.55","publishedAt":"2026-12-24","notes":["Splash screen: the 0/1 digits now fall fast as one continuous chain that sways side to side like a wave."],"notesFa":["اسپلش: اعداد ۰/۱ حالا سریع و به صورت یک زنجیرهٔ پیوسته پایین می‌آیند و مثل موج به چپ و راست خم می‌شوند."]},{"versionCode":55,"versionName":"1.0.54","publishedAt":"2026-12-23","notes":["Splash screen: slow gold 0/1 rain, a 10-second cold start and a fading Configuring… line.","Update dialog lists every version newer than the installed one, with the notes of each version.","New tools: bandwidth monitor, connection stability test, Wake-on-LAN and a Wi-Fi security card with WPS and DNS warnings.","Scanner compares each discovery with the previous scan and lists new and missing devices.","Network change alerts: notification when the connection drops, the Wi-Fi changes or the IP changes.","Reports can be saved as plain text (TXT) too."],"notesFa":["اسپلش: بارون کند اعداد طلایی ۰/۱، شروع سرد ۱۰ ثانیه‌ای و نوشتهٔ کم‌رنگ و پررنگ «در حال پیکربندی…».","دیالوگ به‌روزرسانی همهٔ نسخه‌های جدیدتر از نسخهٔ نصب‌شده را با تغییرات هر نسخه نشان می‌دهد.","ابزارهای جدید: مانیتور پهنای باند، تست پایداری اتصال، Wake-on-LAN و کارت امنیت وای‌فای با WPS و هشدار DNS.","اسکنر هر کاوش را با اسکن قبلی مقایسه می‌کند و دستگاه‌های جدید و دیده‌نشده را نشان می‌دهد.","هشدار تغییر شبکه: اعلان هنگام قطع اتصال، تغییر وای‌فای یا تغییر IP.","گزارش‌ها حالا به صورت متن ساده (TXT) هم ذخیره می‌شوند."]},{"versionCode":54,"versionName":"1.0.53","publishedAt":"2026-12-23","notes":["Terminal service stops and its notification is removed after disconnect, app close, or a remote server/network disconnect.","Settings shows category tiles first and opens only the selected category.","Five new backgrounds: hex mesh, circuit traces, contour lines, data matrix and satellite orbits."],"notesFa":["سرویس ترمینال پس از قطع اتصال، بستن برنامه یا قطع شدن از سمت سرور/شبکه متوقف می‌شود و نوتیفیکیشن آن پاک می‌شود.","تنظیمات ابتدا فقط دسته‌بندی‌ها را نشان می‌دهد و با انتخاب هر دسته فقط موارد همان دسته باز می‌شود.","پنج پس‌زمینهٔ جدید: شبکهٔ شش‌ضلعی، مدار الکترونیکی، خطوط هم‌تراز، ماتریس داده و مدار ماهواره."]},{"versionCode":53,"versionName":"1.0.52","publishedAt":"2026-12-22","notes":["SSH/Telnet terminal: Termux-like black terminal with prompt and monospace output.","Terminal tabs: open, switch and close multiple sessions.","Extra keys row: Tab, Esc, Up, Down and Ctrl+C; command history with Up/Down.","Copy output, paste into the input, search output lines and change text size.","Export the terminal output to a text file and share it.","Host keys are saved on first connect and checked on later connections; a changed key stops the connection.","The session stays alive in the background, and the screen stays on while connected."],"notesFa":["ترمینال SSH/Telnet: نمایشگر سیاه شبیه Termux با پرامپت و متن تک‌فاصله.","تب‌های ترمینال: باز کردن، جابه‌جایی و بستن چند نشست.","ردیف کلیدهای اضافی: Tab، Esc، Up، Down و Ctrl+C؛ تاریخچهٔ دستورها با بالا/پایین.","کپی خروجی، جای‌گذاری در ورودی، جستجو در خطوط خروجی و تغییر اندازهٔ متن.","ذخیرهٔ خروجی ترمینال در فایل متنی و اشتراک‌گذاری آن.","کلید میزبان در اولین اتصال ذخیره می‌شود و در اتصال‌های بعدی بررسی می‌شود؛ تغییر کلید اتصال را قطع می‌کند.","نشست در پس‌زمینه زنده می‌ماند و صفحه هنگام اتصال روشن می‌ماند."]},{"versionCode":52,"versionName":"1.0.51","publishedAt":"2026-12-21","notes":["Content, tab labels and buttons stay above the phone's navigation buttons. The app measures the bottom bar height from the window and pads with it when the system does not report it.","Splash screen: the 0/1 digits no longer overlap; columns and line spacing follow the glyph size.","The in-app guide card is now centered on screen so it never sits behind the phone's navigation buttons.","Settings screen: items are grouped into categories shown as icon tiles (4 per row); tapping a tile scrolls to that section."],"notesFa":["محتوا، نوشته‌های نوار پایین و دکمه‌ها دیگر زیر دکمه‌های ناوبری گوشی نمی‌روند. برنامه ارتفاع نوار پایین را از خود پنجره اندازه می‌گیرد و اگر سیستم آن را گزارش نکند، همان مقدار را فاصله می‌دهد.","صفحهٔ اسپلش: اعداد ۰ و ۱ دیگر روی هم نمی‌افتند؛ فاصلهٔ ستون‌ها و خط‌ها با اندازهٔ رقم‌ها تنظیم می‌شود.","کارت راهنمای داخل برنامه حالا در مرکز صفحه نمایش داده می‌شود تا هرگز زیر دکمه‌های ناوبری گوشی نرود.","صفحهٔ تنظیمات: آیتم‌ها به دسته‌ها گروه‌بندی شده و به صورت کاشی‌های نماددار (۴ تا در هر ردیف) نمایش داده می‌شوند؛ با زدن روی هر کاشی به آن بخش می‌روید."]},{"versionCode":51,"versionName":"1.0.50","publishedAt":"2026-12-21","notes":["Content, tab labels and buttons stay above the phone's navigation buttons. The app measures the bottom bar height from the window and pads with it when the system does not report it.","Splash screen: the 0/1 digits no longer overlap; columns and line spacing follow the glyph size.","The in-app guide card is now centered on screen so it never sits behind the phone's navigation buttons."],"notesFa":["محتوا، نوشته‌های نوار پایین و دکمه‌ها دیگر زیر دکمه‌های ناوبری گوشی نمی‌روند. برنامه ارتفاع نوار پایین را از خود پنجره اندازه می‌گیرد و اگر سیستم آن را گزارش نکند، همان مقدار را فاصله می‌دهد.","صفحهٔ اسپلش: اعداد ۰ و ۱ دیگر روی هم نمی‌افتند؛ فاصلهٔ ستون‌ها و خط‌ها با اندازهٔ رقم‌ها تنظیم می‌شود.","کارت راهنمای داخل برنامه حالا در مرکز صفحه نمایش داده می‌شود تا هرگز زیر دکمه‌های ناوبری گوشی نرود."]},{"versionCode":50,"versionName":"1.0.49","publishedAt":"2026-12-21","notes":["Content, tab labels and buttons stay above the phone's navigation buttons. The app measures the bottom bar height from the window and pads with it when the system does not report it.","Splash screen: the 0/1 digits no longer overlap; columns and line spacing follow the glyph size.","The in-app guide card now stays fully above the phone's navigation buttons."],"notesFa":["محتوا، نوشته‌های نوار پایین و دکمه‌ها دیگر زیر دکمه‌های ناوبری گوشی نمی‌روند. برنامه ارتفاع نوار پایین را از خود پنجره اندازه می‌گیرد و اگر سیستم آن را گزارش نکند، همان مقدار را فاصله می‌دهد.","صفحهٔ اسپلش: اعداد ۰ و ۱ دیگر روی هم نمی‌افتند؛ فاصلهٔ ستون‌ها و خط‌ها با اندازهٔ رقم‌ها تنظیم می‌شود.","کارت راهنمای داخل برنامه حالا کامل بالای دکمه‌های ناوبری گوشی دیده می‌شود."]},{"versionCode":49,"versionName":"1.0.48","publishedAt":"2026-12-21","notes":["Updates now download and install inside the app: tap Download new version, then Install update. Android may ask you to allow NetALL to install apps the first time.","The downloaded file stays only in the app's private cache and is deleted automatically after the update."],"notesFa":["به‌روزرسانی حالا در خود برنامه دانلود و نصب می‌شود: «دانلود نسخهٔ جدید» را بزن، بعد «نصب به‌روزرسانی». بار اول ممکن است اندروید اجازهٔ نصب برنامه برای NetALL را بخواهد.","فایل دانلودشده فقط در حافظهٔ موقت خصوصی برنامه می‌ماند و پس از به‌روزرسانی خودکار پاک می‌شود."]},{"versionCode":48,"versionName":"1.0.47","publishedAt":"2026-12-21","notes":["Dark mode: texts without a color of their own now take the theme's light text color instead of black, so every label stays readable on the dark background."],"notesFa":["حالت تیره: نوشته‌هایی که رنگ جداگانه نداشتند حالا رنگ روشن تم را می‌گیرند، نه سیاه؛ پس همهٔ نوشته‌ها روی پس‌زمینهٔ تیره خوانا هستند."]},{"versionCode":47,"versionName":"1.0.46","publishedAt":"2026-12-21","notes":["Settings, Appearance has a new Background choice with five network themes: Network grid, Radar, Signal waves, Network map and Frequency spectrum. A preview shows the selected one.","The background is saved with your settings, is included in settings export, and follows dark and light mode."],"notesFa":["در تنظیمات، بخش ظاهر و زبان، گزینهٔ «پس‌زمینه» اضافه شد با پنج طرح شبکه‌ای: شبکه، رادار، موج سیگنال، نقشهٔ شبکه و طیف فرکانس. پیش‌نمایش طرح انتخاب‌شده را نشان می‌دهد.","پس‌زمینه با تنظیمات ذخیره می‌شود، در خروجی تنظیمات می‌آید و با تم تیره و روشن هماهنگ است."]}]}
+{
+  "versionCode": 59,
+  "versionName": "1.0.58",
+  "apk": "NET-ANALYZER-1.0.58.apk",
+  "size": 3238957,
+  "sha256": "78f0fe808c17e34eff08daa1626eb36b2feb039ef2ae298857e6eb65be74f369",
+  "minSdk": 26,
+  "publishedAt": "2026-12-26",
+  "notes": [
+    "History retention per group: choose days for traffic samples, ping results and scans/tool history (off, 7, 30, 90 or 180); older rows are deleted at once and at every start.",
+    "Database size is shown in Settings > Storage and refreshes after cleanup.",
+    "Shared HistoryPruner removes duplicated cleanup code; the old single auto-clear setting is removed and its value seeds the new options.",
+    "One-command release script builds APK and AAB, updates all version files and the download page, and uploads the APK."
+  ],
+  "notesFa": [
+    "مدت نگهداری تاریخچه برای هر گروه جداگانه: نمونه‌های ترافیک، نتیجه‌های پینگ و اسکن‌ها/تاریخچهٔ ابزارها (خاموش، ۷، ۳۰، ۹۰ یا ۱۸۰ روز)؛ ردیف‌های قدیمی‌تر فوراً و در هر شروع برنامه پاک می‌شوند.",
+    "حجم دیتابیس در تنظیمات > ذخیره‌سازی دیده می‌شود و بعد از پاک‌سازی به‌روز می‌شود.",
+    "کلاس مشترک HistoryPruner کد تکراری پاک‌سازی را حذف کرد؛ تنظیم قدیمی پاک‌سازی خودکار حذف شد و مقدار آن پیش‌فرض گزینه‌های جدید است.",
+    "اسکریپت تک‌دستوری انتشار APK و AAB را می‌سازد، همهٔ فایل‌های نسخه و صفحهٔ دانلود را به‌روز می‌کند و APK را آپلود می‌کند."
+  ],
+  "history": [
+    {
+      "versionCode": 59,
+      "versionName": "1.0.58",
+      "publishedAt": "2026-12-26",
+      "notes": [
+        "History retention per group: choose days for traffic samples, ping results and scans/tool history (off, 7, 30, 90 or 180); older rows are deleted at once and at every start.",
+        "Database size is shown in Settings > Storage and refreshes after cleanup.",
+        "Shared HistoryPruner removes duplicated cleanup code; the old single auto-clear setting is removed and its value seeds the new options.",
+        "One-command release script builds APK and AAB, updates all version files and the download page, and uploads the APK."
+      ],
+      "notesFa": [
+        "مدت نگهداری تاریخچه برای هر گروه جداگانه: نمونه‌های ترافیک، نتیجه‌های پینگ و اسکن‌ها/تاریخچهٔ ابزارها (خاموش، ۷، ۳۰، ۹۰ یا ۱۸۰ روز)؛ ردیف‌های قدیمی‌تر فوراً و در هر شروع برنامه پاک می‌شوند.",
+        "حجم دیتابیس در تنظیمات > ذخیره‌سازی دیده می‌شود و بعد از پاک‌سازی به‌روز می‌شود.",
+        "کلاس مشترک HistoryPruner کد تکراری پاک‌سازی را حذف کرد؛ تنظیم قدیمی پاک‌سازی خودکار حذف شد و مقدار آن پیش‌فرض گزینه‌های جدید است.",
+        "اسکریپت تک‌دستوری انتشار APK و AAB را می‌سازد، همهٔ فایل‌های نسخه و صفحهٔ دانلود را به‌روز می‌کند و APK را آپلود می‌کند."
+      ]
+    },
+    {
+      "versionCode": 58,
+      "versionName": "1.0.57",
+      "publishedAt": "2026-12-26",
+      "notes": [
+        "Automatic history cleanup: the retention slider deletes older rows now and at every start; the database size is shown in Settings > Storage.",
+        "Scheduler: several targets (comma or line separated) and a notification when a target does not answer.",
+        "Network change alerts in the background with a periodic check and notification.",
+        "Share plain-text reports from the multi-target ping and the channel congestion test.",
+        "Widget: refresh button, last update time and next scheduled test time.",
+        "Accessibility: setting categories announce their selected state; localized units for days and minutes.",
+        "Room database schema exported; JVM tests added for target parsing, congestion rules, retention and SSH host keys; GitHub Actions runs the tests.",
+        "Release helper script (scripts/release.py) bumps the version and updates every version file from the built APK, then uploads it.",
+        "The app, workers and widget share one database connection and keep data on schema mismatch instead of clearing it.",
+        "SSH host keys use trust on first use: the first fingerprint is saved and a changed key blocks the connection."
+      ],
+      "notesFa": [
+        "پاک‌سازی خودکار تاریخچه: اسلایدر نگهداری ردیف‌های قدیمی‌تر را همین حالا و در هر شروع برنامه پاک می‌کند؛ حجم دیتابیس در تنظیمات > ذخیره‌سازی دیده می‌شود.",
+        "برنامه‌ریز: چند هدف (با ویرگول یا خط جدید) و اعلان وقتی هدفی پاسخ ندهد.",
+        "اعلان تغییر شبکه در پس‌زمینه با بررسی دوره‌ای و اعلان.",
+        "اشتراک گزارش متنی از پینگ چندمقصدی و تست شلوغی کانال.",
+        "ویجت: دکمهٔ به‌روزرسانی، زمان آخرین به‌روزرسانی و زمان تست زمان‌بندی‌شدهٔ بعدی.",
+        "دسترس‌پذیری: دسته‌های تنظیمات حالت انتخاب‌شده را اعلام می‌کنند؛ یکاهای روز و دقیقه محلی شدند.",
+        "اسکیمای دیتابیس Room صادر شد؛ تست‌های JVM برای تجزیهٔ هدف‌ها، قواعد شلوغی، نگهداری تاریخچه و کلید میزبان SSH اضافه شد و GitHub Actions تست‌ها را اجرا می‌کند.",
+        "اسکریپت انتشار (scripts/release.py) نسخه را بالا می‌برد، همهٔ فایل‌های نسخه را از APK ساخته‌شده به‌روز می‌کند و آن را آپلود می‌کند.",
+        "برنامه، ورکرها و ویجت یک اتصال دیتابیس مشترک دارند و در ناسازگاری اسکیما داده را پاک نمی‌کنند.",
+        "کلید میزبان SSH با اعتماد در اولین اتصال: اثرانگشت اول ذخیره می‌شود و تغییر کلید جلوی اتصال را می‌گیرد."
+      ]
+    },
+    {
+      "versionCode": 57,
+      "versionName": "1.0.56",
+      "publishedAt": "2026-12-24",
+      "notes": [
+        "Background bandwidth monitor saves device traffic every 15 minutes, even with the screen off.",
+        "Scanner: give discovered devices your own name; the name shows on the grid and the device card.",
+        "Speed test: history of the last 30 tests and an optional custom server URL.",
+        "Diagnostics: multi-target ping runs several hosts at the same time.",
+        "Automatic test schedule: periodic ping in the background with a chosen interval and target.",
+        "Wi-Fi channels: channel congestion test pings the router and combines latency, jitter and loss with channel load.",
+        "Port scan: detects the service version from SSH, HTTP, FTP, SMTP and database banners.",
+        "Settings can be restored from a text file.",
+        "History shows more entries on demand; DNS and WHOIS results are cached for their TTL.",
+        "The splash screen and animations follow the system reduce-motion setting.",
+        "R8 code and resource shrinking make the APK much smaller (about 3.2 MB instead of 13.7 MB).",
+        "New home screen widget with the last speed test, last ping and device count."
+      ],
+      "notesFa": [
+        "مانیتور پهنای باند پس‌زمینه هر ۱۵ دقیقه ترافیک دستگاه را حتی با خاموش بودن صفحه ذخیره می‌کند.",
+        "اسکنر: می‌توانید برای دستگاه‌های پیداشده نام دلخواه بگذارید؛ نام روی شبکه و کارت دستگاه دیده می‌شود.",
+        "تست سرعت: سابقهٔ ۳۰ تست آخر و آدرس سرور دلخواه.",
+        "عیب‌یابی: پینگ چندمقصدی چند میزبان را هم‌زمان اجرا می‌کند.",
+        "برنامه‌ریز تست خودکار: پینگ دوره‌ای در پس‌زمینه با فاصله و هدف دلخواه.",
+        "کانال‌های وای‌فای: تست شلوغی کانال با پینگ روتر و ترکیب تأخیر، جیتر و افت بسته با بار کانال.",
+        "اسکن پورت: نسخهٔ سرویس را از بنر SSH، HTTP، FTP، SMTP و دیتابیس تشخیص می‌دهد.",
+        "تنظیمات را می‌توان از فایل متنی بازیابی کرد.",
+        "تاریخچه با دکمهٔ «نمایش بیشتر» موارد بیشتری نشان می‌دهد؛ نتیجهٔ DNS و WHOIS تا پایان TTL ذخیره می‌شود.",
+        "صفحهٔ اسپلش و انیمیشن‌ها تنظیم کاهش انیمیشن سیستم را رعایت می‌کنند.",
+        "فشرده‌سازی کد و منابع با R8 حجم APK را خیلی کم کرد (حدود ۳٫۲ مگابایت به جای ۱۳٫۷ مگابایت).",
+        "ویجت جدید صفحهٔ اصلی با آخرین تست سرعت، آخرین پینگ و تعداد دستگاه‌ها."
+      ]
+    },
+    {
+      "versionCode": 56,
+      "versionName": "1.0.55",
+      "publishedAt": "2026-12-24",
+      "notes": [
+        "Splash screen: the 0/1 digits now fall fast as one continuous chain that sways side to side like a wave."
+      ],
+      "notesFa": [
+        "اسپلش: اعداد ۰/۱ حالا سریع و به صورت یک زنجیرهٔ پیوسته پایین می‌آیند و مثل موج به چپ و راست خم می‌شوند."
+      ]
+    },
+    {
+      "versionCode": 55,
+      "versionName": "1.0.54",
+      "publishedAt": "2026-12-23",
+      "notes": [
+        "Splash screen: slow gold 0/1 rain, a 10-second cold start and a fading Configuring… line.",
+        "Update dialog lists every version newer than the installed one, with the notes of each version.",
+        "New tools: bandwidth monitor, connection stability test, Wake-on-LAN and a Wi-Fi security card with WPS and DNS warnings.",
+        "Scanner compares each discovery with the previous scan and lists new and missing devices.",
+        "Network change alerts: notification when the connection drops, the Wi-Fi changes or the IP changes.",
+        "Reports can be saved as plain text (TXT) too."
+      ],
+      "notesFa": [
+        "اسپلش: بارون کند اعداد طلایی ۰/۱، شروع سرد ۱۰ ثانیه‌ای و نوشتهٔ کم‌رنگ و پررنگ «در حال پیکربندی…».",
+        "دیالوگ به‌روزرسانی همهٔ نسخه‌های جدیدتر از نسخهٔ نصب‌شده را با تغییرات هر نسخه نشان می‌دهد.",
+        "ابزارهای جدید: مانیتور پهنای باند، تست پایداری اتصال، Wake-on-LAN و کارت امنیت وای‌فای با WPS و هشدار DNS.",
+        "اسکنر هر کاوش را با اسکن قبلی مقایسه می‌کند و دستگاه‌های جدید و دیده‌نشده را نشان می‌دهد.",
+        "هشدار تغییر شبکه: اعلان هنگام قطع اتصال، تغییر وای‌فای یا تغییر IP.",
+        "گزارش‌ها حالا به صورت متن ساده (TXT) هم ذخیره می‌شوند."
+      ]
+    },
+    {
+      "versionCode": 54,
+      "versionName": "1.0.53",
+      "publishedAt": "2026-12-23",
+      "notes": [
+        "Terminal service stops and its notification is removed after disconnect, app close, or a remote server/network disconnect.",
+        "Settings shows category tiles first and opens only the selected category.",
+        "Five new backgrounds: hex mesh, circuit traces, contour lines, data matrix and satellite orbits."
+      ],
+      "notesFa": [
+        "سرویس ترمینال پس از قطع اتصال، بستن برنامه یا قطع شدن از سمت سرور/شبکه متوقف می‌شود و نوتیفیکیشن آن پاک می‌شود.",
+        "تنظیمات ابتدا فقط دسته‌بندی‌ها را نشان می‌دهد و با انتخاب هر دسته فقط موارد همان دسته باز می‌شود.",
+        "پنج پس‌زمینهٔ جدید: شبکهٔ شش‌ضلعی، مدار الکترونیکی، خطوط هم‌تراز، ماتریس داده و مدار ماهواره."
+      ]
+    },
+    {
+      "versionCode": 53,
+      "versionName": "1.0.52",
+      "publishedAt": "2026-12-22",
+      "notes": [
+        "SSH/Telnet terminal: Termux-like black terminal with prompt and monospace output.",
+        "Terminal tabs: open, switch and close multiple sessions.",
+        "Extra keys row: Tab, Esc, Up, Down and Ctrl+C; command history with Up/Down.",
+        "Copy output, paste into the input, search output lines and change text size.",
+        "Export the terminal output to a text file and share it.",
+        "Host keys are saved on first connect and checked on later connections; a changed key stops the connection.",
+        "The session stays alive in the background, and the screen stays on while connected."
+      ],
+      "notesFa": [
+        "ترمینال SSH/Telnet: نمایشگر سیاه شبیه Termux با پرامپت و متن تک‌فاصله.",
+        "تب‌های ترمینال: باز کردن، جابه‌جایی و بستن چند نشست.",
+        "ردیف کلیدهای اضافی: Tab، Esc، Up، Down و Ctrl+C؛ تاریخچهٔ دستورها با بالا/پایین.",
+        "کپی خروجی، جای‌گذاری در ورودی، جستجو در خطوط خروجی و تغییر اندازهٔ متن.",
+        "ذخیرهٔ خروجی ترمینال در فایل متنی و اشتراک‌گذاری آن.",
+        "کلید میزبان در اولین اتصال ذخیره می‌شود و در اتصال‌های بعدی بررسی می‌شود؛ تغییر کلید اتصال را قطع می‌کند.",
+        "نشست در پس‌زمینه زنده می‌ماند و صفحه هنگام اتصال روشن می‌ماند."
+      ]
+    },
+    {
+      "versionCode": 52,
+      "versionName": "1.0.51",
+      "publishedAt": "2026-12-21",
+      "notes": [
+        "Content, tab labels and buttons stay above the phone's navigation buttons. The app measures the bottom bar height from the window and pads with it when the system does not report it.",
+        "Splash screen: the 0/1 digits no longer overlap; columns and line spacing follow the glyph size.",
+        "The in-app guide card is now centered on screen so it never sits behind the phone's navigation buttons.",
+        "Settings screen: items are grouped into categories shown as icon tiles (4 per row); tapping a tile scrolls to that section."
+      ],
+      "notesFa": [
+        "محتوا، نوشته‌های نوار پایین و دکمه‌ها دیگر زیر دکمه‌های ناوبری گوشی نمی‌روند. برنامه ارتفاع نوار پایین را از خود پنجره اندازه می‌گیرد و اگر سیستم آن را گزارش نکند، همان مقدار را فاصله می‌دهد.",
+        "صفحهٔ اسپلش: اعداد ۰ و ۱ دیگر روی هم نمی‌افتند؛ فاصلهٔ ستون‌ها و خط‌ها با اندازهٔ رقم‌ها تنظیم می‌شود.",
+        "کارت راهنمای داخل برنامه حالا در مرکز صفحه نمایش داده می‌شود تا هرگز زیر دکمه‌های ناوبری گوشی نرود.",
+        "صفحهٔ تنظیمات: آیتم‌ها به دسته‌ها گروه‌بندی شده و به صورت کاشی‌های نماددار (۴ تا در هر ردیف) نمایش داده می‌شوند؛ با زدن روی هر کاشی به آن بخش می‌روید."
+      ]
+    },
+    {
+      "versionCode": 51,
+      "versionName": "1.0.50",
+      "publishedAt": "2026-12-21",
+      "notes": [
+        "Content, tab labels and buttons stay above the phone's navigation buttons. The app measures the bottom bar height from the window and pads with it when the system does not report it.",
+        "Splash screen: the 0/1 digits no longer overlap; columns and line spacing follow the glyph size.",
+        "The in-app guide card is now centered on screen so it never sits behind the phone's navigation buttons."
+      ],
+      "notesFa": [
+        "محتوا، نوشته‌های نوار پایین و دکمه‌ها دیگر زیر دکمه‌های ناوبری گوشی نمی‌روند. برنامه ارتفاع نوار پایین را از خود پنجره اندازه می‌گیرد و اگر سیستم آن را گزارش نکند، همان مقدار را فاصله می‌دهد.",
+        "صفحهٔ اسپلش: اعداد ۰ و ۱ دیگر روی هم نمی‌افتند؛ فاصلهٔ ستون‌ها و خط‌ها با اندازهٔ رقم‌ها تنظیم می‌شود.",
+        "کارت راهنمای داخل برنامه حالا در مرکز صفحه نمایش داده می‌شود تا هرگز زیر دکمه‌های ناوبری گوشی نرود."
+      ]
+    },
+    {
+      "versionCode": 50,
+      "versionName": "1.0.49",
+      "publishedAt": "2026-12-21",
+      "notes": [
+        "Content, tab labels and buttons stay above the phone's navigation buttons. The app measures the bottom bar height from the window and pads with it when the system does not report it.",
+        "Splash screen: the 0/1 digits no longer overlap; columns and line spacing follow the glyph size.",
+        "The in-app guide card now stays fully above the phone's navigation buttons."
+      ],
+      "notesFa": [
+        "محتوا، نوشته‌های نوار پایین و دکمه‌ها دیگر زیر دکمه‌های ناوبری گوشی نمی‌روند. برنامه ارتفاع نوار پایین را از خود پنجره اندازه می‌گیرد و اگر سیستم آن را گزارش نکند، همان مقدار را فاصله می‌دهد.",
+        "صفحهٔ اسپلش: اعداد ۰ و ۱ دیگر روی هم نمی‌افتند؛ فاصلهٔ ستون‌ها و خط‌ها با اندازهٔ رقم‌ها تنظیم می‌شود.",
+        "کارت راهنمای داخل برنامه حالا کامل بالای دکمه‌های ناوبری گوشی دیده می‌شود."
+      ]
+    },
+    {
+      "versionCode": 49,
+      "versionName": "1.0.48",
+      "publishedAt": "2026-12-21",
+      "notes": [
+        "Updates now download and install inside the app: tap Download new version, then Install update. Android may ask you to allow NetALL to install apps the first time.",
+        "The downloaded file stays only in the app's private cache and is deleted automatically after the update."
+      ],
+      "notesFa": [
+        "به‌روزرسانی حالا در خود برنامه دانلود و نصب می‌شود: «دانلود نسخهٔ جدید» را بزن، بعد «نصب به‌روزرسانی». بار اول ممکن است اندروید اجازهٔ نصب برنامه برای NetALL را بخواهد.",
+        "فایل دانلودشده فقط در حافظهٔ موقت خصوصی برنامه می‌ماند و پس از به‌روزرسانی خودکار پاک می‌شود."
+      ]
+    },
+    {
+      "versionCode": 48,
+      "versionName": "1.0.47",
+      "publishedAt": "2026-12-21",
+      "notes": [
+        "Dark mode: texts without a color of their own now take the theme's light text color instead of black, so every label stays readable on the dark background."
+      ],
+      "notesFa": [
+        "حالت تیره: نوشته‌هایی که رنگ جداگانه نداشتند حالا رنگ روشن تم را می‌گیرند، نه سیاه؛ پس همهٔ نوشته‌ها روی پس‌زمینهٔ تیره خوانا هستند."
+      ]
+    }
+  ]
+}
