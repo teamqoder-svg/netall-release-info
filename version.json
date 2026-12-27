@@ -1,24 +1,41 @@
 {
-  "versionCode": 59,
-  "versionName": "1.0.58",
-  "apk": "NET-ANALYZER-1.0.58.apk",
-  "size": 3238957,
-  "sha256": "78f0fe808c17e34eff08daa1626eb36b2feb039ef2ae298857e6eb65be74f369",
+  "versionCode": 60,
+  "versionName": "1.0.59",
+  "apk": "NET-ANALYZER-1.0.59.apk",
+  "size": 3239561,
+  "sha256": "32978b3a5985b9d4c885ca998d982014b3ca75b84fbf197abcb83ef762c3493d",
   "minSdk": 26,
-  "publishedAt": "2026-12-26",
+  "publishedAt": "2026-12-27",
   "notes": [
-    "History retention per group: choose days for traffic samples, ping results and scans/tool history (off, 7, 30, 90 or 180); older rows are deleted at once and at every start.",
-    "Database size is shown in Settings > Storage and refreshes after cleanup.",
-    "Shared HistoryPruner removes duplicated cleanup code; the old single auto-clear setting is removed and its value seeds the new options.",
-    "One-command release script builds APK and AAB, updates all version files and the download page, and uploads the APK."
+    "Device discovery now compares against the last saved scan of the same subnet, removes devices no longer seen, keeps the saved list when a scan finds nothing, and shows a clear error if saving fails.",
+    "The first scan shows a normal \"saved\" message instead of the old \"no earlier scan\" warning.",
+    "Cell info reads the data SIM and falls back to another active SIM, taking the operator name and MCC/MNC from several sources.",
+    "The release script now commits and pushes the main repository and the public netall-release-info repository after deploy and publish."
   ],
   "notesFa": [
-    "مدت نگهداری تاریخچه برای هر گروه جداگانه: نمونه‌های ترافیک، نتیجه‌های پینگ و اسکن‌ها/تاریخچهٔ ابزارها (خاموش، ۷، ۳۰، ۹۰ یا ۱۸۰ روز)؛ ردیف‌های قدیمی‌تر فوراً و در هر شروع برنامه پاک می‌شوند.",
-    "حجم دیتابیس در تنظیمات > ذخیره‌سازی دیده می‌شود و بعد از پاک‌سازی به‌روز می‌شود.",
-    "کلاس مشترک HistoryPruner کد تکراری پاک‌سازی را حذف کرد؛ تنظیم قدیمی پاک‌سازی خودکار حذف شد و مقدار آن پیش‌فرض گزینه‌های جدید است.",
-    "اسکریپت تک‌دستوری انتشار APK و AAB را می‌سازد، همهٔ فایل‌های نسخه و صفحهٔ دانلود را به‌روز می‌کند و APK را آپلود می‌کند."
+    "شناسایی دستگاه‌ها حالا با آخرین اسکن ذخیره‌شدهٔ همان زیرشبکه مقایسه می‌شود، دستگاه‌های دیده‌نشده را حذف می‌کند، در اسکن خالی لیست قبلی را نگه می‌دارد و اگر ذخیره شکست بخورد خطای واضح نشان می‌دهد.",
+    "اسکن اول به‌جای هشدار قدیمی «اسکن قبلی ذخیره نشده» پیام عادی «ذخیره شد» را نشان می‌دهد.",
+    "اطلاعات سلولی از سیم‌کارت اینترنت خوانده می‌شود و اگر لازم باشد به سیم‌کارت فعال دیگر برمی‌گردد؛ نام اپراتور و MCC/MNC از چند منبع گرفته می‌شوند.",
+    "اسکریپت انتشار حالا بعد از deploy و publish، ریپوی اصلی و ریپوی عمومی netall-release-info را کامیت و push می‌کند."
   ],
   "history": [
+    {
+      "versionCode": 60,
+      "versionName": "1.0.59",
+      "publishedAt": "2026-12-27",
+      "notes": [
+        "Device discovery now compares against the last saved scan of the same subnet, removes devices no longer seen, keeps the saved list when a scan finds nothing, and shows a clear error if saving fails.",
+        "The first scan shows a normal \"saved\" message instead of the old \"no earlier scan\" warning.",
+        "Cell info reads the data SIM and falls back to another active SIM, taking the operator name and MCC/MNC from several sources.",
+        "The release script now commits and pushes the main repository and the public netall-release-info repository after deploy and publish."
+      ],
+      "notesFa": [
+        "شناسایی دستگاه‌ها حالا با آخرین اسکن ذخیره‌شدهٔ همان زیرشبکه مقایسه می‌شود، دستگاه‌های دیده‌نشده را حذف می‌کند، در اسکن خالی لیست قبلی را نگه می‌دارد و اگر ذخیره شکست بخورد خطای واضح نشان می‌دهد.",
+        "اسکن اول به‌جای هشدار قدیمی «اسکن قبلی ذخیره نشده» پیام عادی «ذخیره شد» را نشان می‌دهد.",
+        "اطلاعات سلولی از سیم‌کارت اینترنت خوانده می‌شود و اگر لازم باشد به سیم‌کارت فعال دیگر برمی‌گردد؛ نام اپراتور و MCC/MNC از چند منبع گرفته می‌شوند.",
+        "اسکریپت انتشار حالا بعد از deploy و publish، ریپوی اصلی و ریپوی عمومی netall-release-info را کامیت و push می‌کند."
+      ]
+    },
     {
       "versionCode": 59,
       "versionName": "1.0.58",
@@ -226,17 +243,6 @@
       "notesFa": [
         "به‌روزرسانی حالا در خود برنامه دانلود و نصب می‌شود: «دانلود نسخهٔ جدید» را بزن، بعد «نصب به‌روزرسانی». بار اول ممکن است اندروید اجازهٔ نصب برنامه برای NetALL را بخواهد.",
         "فایل دانلودشده فقط در حافظهٔ موقت خصوصی برنامه می‌ماند و پس از به‌روزرسانی خودکار پاک می‌شود."
-      ]
-    },
-    {
-      "versionCode": 48,
-      "versionName": "1.0.47",
-      "publishedAt": "2026-12-21",
-      "notes": [
-        "Dark mode: texts without a color of their own now take the theme's light text color instead of black, so every label stays readable on the dark background."
-      ],
-      "notesFa": [
-        "حالت تیره: نوشته‌هایی که رنگ جداگانه نداشتند حالا رنگ روشن تم را می‌گیرند، نه سیاه؛ پس همهٔ نوشته‌ها روی پس‌زمینهٔ تیره خوانا هستند."
       ]
     }
   ]
