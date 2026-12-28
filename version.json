@@ -1,24 +1,33 @@
 {
-  "versionCode": 60,
-  "versionName": "1.0.59",
-  "apk": "NET-ANALYZER-1.0.59.apk",
-  "size": 3239561,
-  "sha256": "32978b3a5985b9d4c885ca998d982014b3ca75b84fbf197abcb83ef762c3493d",
+  "versionCode": 61,
+  "versionName": "1.0.60",
+  "apk": "NET-ANALYZER-1.0.60.apk",
+  "size": 3827933,
+  "sha256": "6d3ce2912ea2f1345ef5bbfd705ee707d43c3dbd919a552fac74b2d553b8f16b",
   "minSdk": 26,
-  "publishedAt": "2026-12-27",
+  "publishedAt": "2026-12-28",
   "notes": [
-    "Device discovery now compares against the last saved scan of the same subnet, removes devices no longer seen, keeps the saved list when a scan finds nothing, and shows a clear error if saving fails.",
-    "The first scan shows a normal \"saved\" message instead of the old \"no earlier scan\" warning.",
-    "Cell info reads the data SIM and falls back to another active SIM, taking the operator name and MCC/MNC from several sources.",
-    "The release script now commits and pushes the main repository and the public netall-release-info repository after deploy and publish."
+    "The splash screen now plays a looping network-constellation video as its background, with a still poster frame and reduced-motion support.",
+    "The \"configuring\" line on the splash screen uses the app typeface in a cleaner, more professional style with side rules."
   ],
   "notesFa": [
-    "شناسایی دستگاه‌ها حالا با آخرین اسکن ذخیره‌شدهٔ همان زیرشبکه مقایسه می‌شود، دستگاه‌های دیده‌نشده را حذف می‌کند، در اسکن خالی لیست قبلی را نگه می‌دارد و اگر ذخیره شکست بخورد خطای واضح نشان می‌دهد.",
-    "اسکن اول به‌جای هشدار قدیمی «اسکن قبلی ذخیره نشده» پیام عادی «ذخیره شد» را نشان می‌دهد.",
-    "اطلاعات سلولی از سیم‌کارت اینترنت خوانده می‌شود و اگر لازم باشد به سیم‌کارت فعال دیگر برمی‌گردد؛ نام اپراتور و MCC/MNC از چند منبع گرفته می‌شوند.",
-    "اسکریپت انتشار حالا بعد از deploy و publish، ریپوی اصلی و ریپوی عمومی netall-release-info را کامیت و push می‌کند."
+    "صفحهٔ اسپلش حالا یک ویدیوی تکرارشوندهٔ شبکهٔ ستاره‌ای را پس‌زمینهٔ خود دارد، با فریم ثابت و پشتیبانی از کاهش حرکت.",
+    "نوشتهٔ «در حال پیکربندی…» روی اسپلش حالا با فونت برنامه و ظاهری مرتب‌تر و حرفه‌ای‌تر و با خطوط کناری نمایش داده می‌شود."
   ],
   "history": [
+    {
+      "versionCode": 61,
+      "versionName": "1.0.60",
+      "publishedAt": "2026-12-28",
+      "notes": [
+        "The splash screen now plays a looping network-constellation video as its background, with a still poster frame and reduced-motion support.",
+        "The \"configuring\" line on the splash screen uses the app typeface in a cleaner, more professional style with side rules."
+      ],
+      "notesFa": [
+        "صفحهٔ اسپلش حالا یک ویدیوی تکرارشوندهٔ شبکهٔ ستاره‌ای را پس‌زمینهٔ خود دارد، با فریم ثابت و پشتیبانی از کاهش حرکت.",
+        "نوشتهٔ «در حال پیکربندی…» روی اسپلش حالا با فونت برنامه و ظاهری مرتب‌تر و حرفه‌ای‌تر و با خطوط کناری نمایش داده می‌شود."
+      ]
+    },
     {
       "versionCode": 60,
       "versionName": "1.0.59",
@@ -230,19 +239,6 @@
         "محتوا، نوشته‌های نوار پایین و دکمه‌ها دیگر زیر دکمه‌های ناوبری گوشی نمی‌روند. برنامه ارتفاع نوار پایین را از خود پنجره اندازه می‌گیرد و اگر سیستم آن را گزارش نکند، همان مقدار را فاصله می‌دهد.",
         "صفحهٔ اسپلش: اعداد ۰ و ۱ دیگر روی هم نمی‌افتند؛ فاصلهٔ ستون‌ها و خط‌ها با اندازهٔ رقم‌ها تنظیم می‌شود.",
         "کارت راهنمای داخل برنامه حالا کامل بالای دکمه‌های ناوبری گوشی دیده می‌شود."
-      ]
-    },
-    {
-      "versionCode": 49,
-      "versionName": "1.0.48",
-      "publishedAt": "2026-12-21",
-      "notes": [
-        "Updates now download and install inside the app: tap Download new version, then Install update. Android may ask you to allow NetALL to install apps the first time.",
-        "The downloaded file stays only in the app's private cache and is deleted automatically after the update."
-      ],
-      "notesFa": [
-        "به‌روزرسانی حالا در خود برنامه دانلود و نصب می‌شود: «دانلود نسخهٔ جدید» را بزن، بعد «نصب به‌روزرسانی». بار اول ممکن است اندروید اجازهٔ نصب برنامه برای NetALL را بخواهد.",
-        "فایل دانلودشده فقط در حافظهٔ موقت خصوصی برنامه می‌ماند و پس از به‌روزرسانی خودکار پاک می‌شود."
       ]
     }
   ]
